@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>내 주변 영화관</title>
+  <link rel="stylesheet" href="../../common.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 공용 헤더: common.js가 채웁니다(받는 사람의 사이트에서는 그 사람의 서비스 이름과 메뉴) -->
+  <header id="site-header"></header>
+
+  <main>
+    <h1>내 주변 영화관</h1>
+    <p>내 위치나 지역 이름으로 가까운 영화관을 찾아 지도에 보여 줍니다.</p>
+
+    <div class="search">
+      <button type="button" id="locBtn">내 위치로 찾기</button>
+      <input id="place" type="search" placeholder="지역 이름 (예: 대전 둔산동)">
+      <button type="button" id="searchBtn">검색</button>
+    </div>
+
+    <div id="map"></div>
+
+    <!-- 결과 칸: app.js가 API 결과를 넣습니다(상태 문구는 setState가 이 바로 위에 넣음) -->
+    <section id="result" class="result"></section>
+  </main>
+
+  <!-- 공용 푸터: common.js가 TMDB 고지를 채우고, 아래 출처 한 줄은 그대로 남습니다 -->
+  <footer id="site-footer">
+    <p>자료 출처: 영화관 위치 Geoapify Places API(Geoapify), 지도 OpenStreetMap contributors, Leaflet</p>
+  </footer>
+
+  <!-- 공용 파일은 맨 위 폴더의 것을 ../../로 부릅니다(내 폴더에 복사하지 않음). 키는 내 폴더의 keys.js -->
+  <script src="../../config.js"></script>
+  <script src="keys.js"></script>
+  <script src="../../common.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
