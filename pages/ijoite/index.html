@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>오늘의 우주 사진관 (APOD)</title>
+  <link rel="stylesheet" href="../../common.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 공용 헤더: common.js가 채웁니다(받는 사람의 사이트에서는 그 사람의 서비스 이름과 메뉴) -->
+  <header id="site-header"></header>
+
+  <main>
+    <h1>오늘의 우주 사진관 (APOD)</h1>
+    <p class="intro">SF 영화를 본 뒤 실제 우주의 모습을 날짜별로 찾아보거나 랜덤으로 감상해 보세요.</p>
+
+    <!-- 컨트롤 막대: 날짜 선택, 날짜 조회 버튼, 랜덤 우주 사진 버튼 -->
+    <div class="controls">
+      <label for="dateInput">날짜 선택</label>
+      <input id="dateInput" type="date" min="1995-06-16">
+      <button id="loadDate" type="button">조회</button>
+      <button id="loadRandom" type="button">랜덤 우주 사진 5장</button>
+    </div>
+
+    <!-- 결과 칸: app.js가 API 결과를 넣습니다(상태 문구는 setState가 이 바로 위에 넣음) -->
+    <section id="result" class="result"></section>
+  </main>
+
+  <!-- 공용 푸터: common.js가 TMDB 고지를 채우고, 아래 출처 한 줄은 그대로 남습니다 -->
+  <footer id="site-footer">
+    <p>자료 출처: NASA APOD (Astronomy Picture of the Day, https://api.nasa.gov/)</p>
+  </footer>
+
+  <!-- 공용 파일은 맨 위 폴더의 것을 ../../로 부릅니다(내 폴더에 복사하지 않음). 키는 내 폴더의 keys.js -->
+  <script src="../../config.js"></script>
+  <script src="keys.js"></script>
+  <script src="../../common.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
